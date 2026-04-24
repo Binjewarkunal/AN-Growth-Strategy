@@ -1,0 +1,1060 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anthlete Nutritions — Brand Execution Strategy</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink:        #0D1117;
+    --ink-mid:    #1E2830;
+    --ink-soft:   #2C3A44;
+    --steel:      #4A5A66;
+    --steel-light:#7A8E9A;
+    --teal:       #1A7A6E;
+    --teal-bright:#22A090;
+    --teal-pale:  #E6F5F3;
+    --teal-faint: #F0FAF8;
+    --amber:      #D97B20;
+    --amber-pale: #FDF3E7;
+    --white:      #FAFCFC;
+    --border:     #DDE6EA;
+    --border-dark:#B8CDD5;
+  }
+
+  * { margin:0; padding:0; box-sizing:border-box; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--white);
+    color: var(--ink);
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* ══════════════════ COVER ══════════════════ */
+  .cover {
+    min-height: 100vh;
+    background: var(--ink);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 80px 72px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .cover::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, var(--teal-bright), var(--amber));
+  }
+
+  .cover::after {
+    content: 'ANTHLETE';
+    position: absolute;
+    right: -40px; bottom: 60px;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 200px;
+    font-weight: 700;
+    color: rgba(255,255,255,0.03);
+    letter-spacing: -8px;
+    line-height: 1;
+    pointer-events: none;
+    white-space: nowrap;
+  }
+
+  .cover-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 48px;
+  }
+
+  .cover-badge-line {
+    width: 32px; height: 2px;
+    background: var(--teal-bright);
+  }
+
+  .cover-badge span {
+    font-size: 10px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--teal-bright);
+    font-weight: 600;
+  }
+
+  .cover h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(48px, 7vw, 88px);
+    font-weight: 300;
+    color: #FFFFFF;
+    line-height: 1.05;
+    letter-spacing: -1px;
+    margin-bottom: 10px;
+  }
+
+  .cover h1 strong {
+    font-weight: 600;
+    color: var(--teal-bright);
+  }
+
+  .cover-subtitle {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(18px, 2.5vw, 26px);
+    font-weight: 300;
+    color: rgba(255,255,255,0.55);
+    letter-spacing: 1px;
+    margin-bottom: 56px;
+    font-style: italic;
+  }
+
+  .cover-rule {
+    width: 64px; height: 1px;
+    background: rgba(255,255,255,0.15);
+    margin-bottom: 40px;
+  }
+
+  .cover-questions {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 60px;
+  }
+
+  .cover-q {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    font-size: 14px;
+    color: rgba(255,255,255,0.65);
+    line-height: 1.5;
+  }
+
+  .cover-q-num {
+    color: var(--teal-bright);
+    font-weight: 600;
+    font-size: 12px;
+    margin-top: 2px;
+    flex-shrink: 0;
+  }
+
+  .cover-meta {
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+    padding-top: 40px;
+    border-top: 1px solid rgba(255,255,255,0.08);
+  }
+
+  .cover-meta-item .label {
+    font-size: 9px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--teal-bright);
+    opacity: 0.8;
+    display: block;
+    margin-bottom: 3px;
+  }
+
+  .cover-meta-item .value {
+    font-size: 14px;
+    color: rgba(255,255,255,0.8);
+    font-weight: 400;
+  }
+
+  /* ══════════════════ LAYOUT ══════════════════ */
+  .page {
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 80px 48px;
+  }
+
+  .section { margin-bottom: 88px; }
+
+  /* ══════════════════ SECTION HEADER ══════════════════ */
+  .section-header {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    margin-bottom: 40px;
+    padding-bottom: 28px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .q-badge {
+    flex-shrink: 0;
+    background: var(--teal);
+    color: #fff;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    padding: 7px 14px;
+    border-radius: 2px;
+    margin-top: 6px;
+  }
+
+  .q-badge.amber { background: var(--amber); }
+
+  .section-title-block {}
+  .section-eyebrow {
+    font-size: 10px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--teal);
+    font-weight: 600;
+    margin-bottom: 6px;
+  }
+
+  .section-eyebrow.amber { color: var(--amber); }
+
+  .section-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(26px, 3.5vw, 40px);
+    font-weight: 500;
+    color: var(--ink);
+    line-height: 1.15;
+  }
+
+  /* ══════════════════ PULL QUOTE ══════════════════ */
+  .pull-quote {
+    background: var(--ink);
+    border-radius: 4px;
+    padding: 36px 40px;
+    margin-bottom: 36px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .pull-quote::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0;
+    width: 4px; height: 100%;
+    background: var(--teal-bright);
+  }
+
+  .pull-quote p {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(18px, 2.5vw, 22px);
+    font-weight: 400;
+    color: #FFFFFF;
+    line-height: 1.6;
+    font-style: italic;
+  }
+
+  .pull-quote p em {
+    color: var(--teal-bright);
+    font-style: normal;
+    font-weight: 600;
+  }
+
+  /* ══════════════════ ROLE SECTION ══════════════════ */
+  .role-intro {
+    font-size: 15px;
+    color: var(--steel);
+    line-height: 1.8;
+    margin-bottom: 32px;
+  }
+
+  .role-intro strong { color: var(--ink); font-weight: 600; }
+
+  .role-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-bottom: 40px;
+  }
+
+  .role-card {
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 28px 24px;
+    background: var(--white);
+    transition: box-shadow 0.2s;
+  }
+
+  .role-card:hover { box-shadow: 0 6px 24px rgba(26,122,110,0.08); }
+
+  .role-card-icon {
+    font-size: 24px;
+    margin-bottom: 14px;
+    display: block;
+  }
+
+  .role-card h4 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--ink);
+    margin-bottom: 8px;
+  }
+
+  .role-card p {
+    font-size: 13px;
+    color: var(--steel);
+    line-height: 1.6;
+  }
+
+  /* ══════════════════ STEPS ══════════════════ */
+  .steps {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    overflow: hidden;
+  }
+
+  .step {
+    padding: 28px 24px;
+    border-right: 1px solid var(--border);
+    position: relative;
+  }
+
+  .step:last-child { border-right: none; }
+
+  .step-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 52px;
+    font-weight: 300;
+    color: var(--teal);
+    opacity: 0.2;
+    line-height: 1;
+    margin-bottom: 6px;
+  }
+
+  .step h4 {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--teal);
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    margin-bottom: 8px;
+  }
+
+  .step p { font-size: 13px; color: var(--steel); line-height: 1.6; }
+
+  .step:nth-child(2) { background: var(--teal-faint); }
+
+  /* ══════════════════ PROBLEM BOX ══════════════════ */
+  .problem-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-bottom: 40px;
+  }
+
+  .problem-box {
+    border-radius: 4px;
+    padding: 28px 28px;
+  }
+
+  .problem-box.situation {
+    background: var(--amber-pale);
+    border: 1px solid #F0C89A;
+  }
+
+  .problem-box.solution {
+    background: var(--teal-pale);
+    border: 1px solid #9ACFC8;
+  }
+
+  .problem-box .pb-label {
+    font-size: 9px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    font-weight: 700;
+    margin-bottom: 14px;
+    display: block;
+  }
+
+  .problem-box.situation .pb-label { color: var(--amber); }
+  .problem-box.solution .pb-label { color: var(--teal); }
+
+  .problem-box ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .problem-box ul li {
+    font-size: 13px;
+    color: var(--ink-soft);
+    padding-left: 18px;
+    position: relative;
+    line-height: 1.5;
+  }
+
+  .problem-box ul li::before {
+    position: absolute; left: 0;
+    font-weight: 700; font-size: 12px;
+  }
+
+  .problem-box.situation ul li::before { content: '·'; color: var(--amber); }
+  .problem-box.solution ul li::before { content: '✓'; color: var(--teal); }
+
+  /* ══════════════════ LEVERS ══════════════════ */
+  .levers-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+  }
+
+  .lever {
+    border-radius: 4px;
+    overflow: hidden;
+    border: 1px solid var(--border);
+  }
+
+  .lever-head {
+    background: var(--ink);
+    padding: 16px 20px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .lever-head .num {
+    width: 28px; height: 28px;
+    border-radius: 50%;
+    background: var(--teal-bright);
+    color: var(--ink);
+    font-size: 11px;
+    font-weight: 700;
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .lever-head h4 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 17px;
+    font-weight: 500;
+    color: #fff;
+    line-height: 1.2;
+  }
+
+  .lever-body {
+    padding: 20px;
+    background: var(--white);
+  }
+
+  .lever-body ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+  }
+
+  .lever-body ul li {
+    font-size: 13px;
+    color: var(--steel);
+    padding-left: 16px;
+    position: relative;
+    line-height: 1.5;
+  }
+
+  .lever-body ul li::before {
+    content: '—';
+    position: absolute; left: 0;
+    color: var(--teal-bright);
+    font-weight: 600;
+    font-size: 11px;
+    top: 1px;
+  }
+
+  /* ══════════════════ APPLE CALLOUT ══════════════════ */
+  .callout {
+    background: linear-gradient(135deg, var(--ink) 0%, #1A2830 100%);
+    border-radius: 4px;
+    padding: 44px 48px;
+    margin: 40px 0;
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+  }
+
+  .callout::after {
+    content: '';
+    position: absolute;
+    inset: 2px;
+    border: 1px solid rgba(34,160,144,0.2);
+    border-radius: 3px;
+    pointer-events: none;
+  }
+
+  .callout p {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(18px, 2.5vw, 24px);
+    font-weight: 400;
+    color: rgba(255,255,255,0.85);
+    line-height: 1.6;
+    font-style: italic;
+    max-width: 640px;
+    margin: 0 auto;
+  }
+
+  .callout p strong {
+    color: var(--teal-bright);
+    font-style: normal;
+    font-weight: 600;
+  }
+
+  /* ══════════════════ ROADMAP ══════════════════ */
+  .roadmap { display: flex; flex-direction: column; gap: 24px; }
+
+  .phase {
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    overflow: hidden;
+  }
+
+  .phase-header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 20px 28px;
+    background: var(--ink);
+  }
+
+  .phase:nth-child(2) .phase-header { background: var(--teal); }
+  .phase:nth-child(3) .phase-header { background: var(--ink-soft); }
+
+  .phase-tag {
+    font-size: 9px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.55);
+    font-weight: 600;
+    flex-shrink: 0;
+    min-width: 72px;
+  }
+
+  .phase-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 24px;
+    font-weight: 500;
+    color: #fff;
+    flex: 1;
+  }
+
+  .phase-period {
+    font-size: 12px;
+    color: rgba(255,255,255,0.5);
+    font-weight: 500;
+    flex-shrink: 0;
+  }
+
+  .phase-body {
+    padding: 28px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+  }
+
+  .phase-item {}
+
+  .phase-item h5 {
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--teal);
+    font-weight: 700;
+    margin-bottom: 8px;
+  }
+
+  .phase:nth-child(2) .phase-item h5 { color: var(--teal); }
+
+  .phase-item p {
+    font-size: 13px;
+    color: var(--steel);
+    line-height: 1.6;
+  }
+
+  /* ══════════════════ OUTCOME BOX ══════════════════ */
+  .outcome {
+    background: var(--teal-pale);
+    border-radius: 4px;
+    padding: 36px 40px;
+    margin: 40px 0;
+    border-left: 4px solid var(--teal-bright);
+  }
+
+  .outcome .oc-label {
+    font-size: 9px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--teal);
+    font-weight: 700;
+    margin-bottom: 12px;
+  }
+
+  .outcome p {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(18px, 2.5vw, 22px);
+    font-weight: 400;
+    color: var(--ink);
+    line-height: 1.6;
+    font-style: italic;
+  }
+
+  /* ══════════════════ HOW I WORK ══════════════════ */
+  .work-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+
+  .work-card {
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 24px 24px;
+    background: var(--white);
+  }
+
+  .work-card h4 {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--teal);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .work-card h4::before {
+    content: '';
+    width: 6px; height: 6px;
+    border-radius: 50%;
+    background: var(--teal-bright);
+    flex-shrink: 0;
+  }
+
+  .work-card p {
+    font-size: 13px;
+    color: var(--steel);
+    line-height: 1.6;
+  }
+
+  /* ══════════════════ RULE ══════════════════ */
+  .rule {
+    height: 1px;
+    background: linear-gradient(90deg, var(--teal-bright), transparent);
+    opacity: 0.3;
+    margin: 0 0 80px;
+  }
+
+  /* ══════════════════ FOOTER ══════════════════ */
+  .footer {
+    background: var(--ink);
+    padding: 44px 48px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+    position: relative;
+  }
+
+  .footer::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--teal-bright), var(--amber));
+  }
+
+  .footer-left .name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px;
+    color: #fff;
+    font-weight: 500;
+    margin-bottom: 4px;
+  }
+
+  .footer-left .role {
+    font-size: 12px;
+    color: rgba(255,255,255,0.4);
+    letter-spacing: 1px;
+  }
+
+  .footer-right {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    text-align: right;
+  }
+
+  .footer-right a {
+    font-size: 12px;
+    color: var(--teal-bright);
+    text-decoration: none;
+    letter-spacing: 0.5px;
+  }
+
+  .footer-right .disclaimer {
+    font-size: 10px;
+    color: rgba(255,255,255,0.2);
+    margin-top: 8px;
+    max-width: 360px;
+    text-align: right;
+    line-height: 1.5;
+  }
+
+  /* ══════════════════ RESPONSIVE ══════════════════ */
+  @media (max-width: 720px) {
+    .cover { padding: 56px 28px; }
+    .page { padding: 56px 24px; }
+    .role-grid, .steps, .levers-grid { grid-template-columns: 1fr; }
+    .problem-grid { grid-template-columns: 1fr; }
+    .phase-body { grid-template-columns: 1fr; }
+    .work-grid { grid-template-columns: 1fr; }
+    .footer { flex-direction: column; text-align: left; }
+    .footer-right { text-align: left; }
+    .footer-right .disclaimer { text-align: left; }
+    .step { border-right: none; border-bottom: 1px solid var(--border); }
+  }
+</style>
+</head>
+<body>
+
+<!-- ════════════════════ COVER ════════════════════ -->
+<div class="cover">
+  <div class="cover-badge">
+    <div class="cover-badge-line"></div>
+    <span>Confidential Strategy Document</span>
+  </div>
+
+  <h1>Anthlete<br><strong>Nutritions</strong></h1>
+  <p class="cover-subtitle">Brand Execution Strategy & Growth Roadmap</p>
+
+  <div class="cover-rule"></div>
+
+  <div class="cover-questions">
+    <div class="cover-q">
+      <span class="cover-q-num">Q1 →</span>
+      <span>How will the strategy be executed — especially without a large team?</span>
+    </div>
+    <div class="cover-q">
+      <span class="cover-q-num">Q2 →</span>
+      <span>How does Anthlete grow its reach without reducing its premium pricing?</span>
+    </div>
+  </div>
+
+  <div class="cover-meta">
+    <div class="cover-meta-item">
+      <span class="label">Prepared By</span>
+      <span class="value">Kunal Binjewar</span>
+    </div>
+    <div class="cover-meta-item">
+      <span class="label">Prepared For</span>
+      <span class="value">Shubham & Team — Anthlete Nutritions</span>
+    </div>
+    <div class="cover-meta-item">
+      <span class="label">Date</span>
+      <span class="value">April 2026</span>
+    </div>
+    <div class="cover-meta-item">
+      <span class="label">Purpose</span>
+      <span class="value">Execution Framework</span>
+    </div>
+  </div>
+</div>
+
+<!-- ════════════════════ BODY ════════════════════ -->
+<div class="page">
+
+  <!-- ── QUESTION 01 ── -->
+  <div class="section">
+    <div class="section-header">
+      <div class="q-badge">Question 01</div>
+      <div class="section-title-block">
+        <div class="section-eyebrow">Execution Model</div>
+        <h2 class="section-title">How Will This Be Executed<br>Without a Large Team?</h2>
+      </div>
+    </div>
+
+    <div class="pull-quote">
+      <p>A strategist does not execute everything. A strategist makes sure <em>everything gets executed</em> — correctly.</p>
+    </div>
+
+    <p class="role-intro">The role I bring is not that of an agency with 20 people. It is the role of a <strong>focused strategist</strong> who owns the thinking, the direction, and the accountability — and coordinates execution efficiently.</p>
+
+    <div class="role-grid">
+      <div class="role-card">
+        <span class="role-card-icon">🧭</span>
+        <h4>Strategy & Decision-Making</h4>
+        <p>Every brand decision — what to communicate, where to show up, how to position — is where consistent value is added. This prevents wasted budget and wrong moves.</p>
+      </div>
+      <div class="role-card">
+        <span class="role-card-icon">⚙️</span>
+        <h4>Execution Coordination</h4>
+        <p>For specialist tasks — content creation, design, video, paid ads — a trusted network of freelancers is engaged per project. Lean costs, high quality. You pay only for what you need.</p>
+      </div>
+      <div class="role-card">
+        <span class="role-card-icon">🔄</span>
+        <h4>Ongoing Guidance & Iteration</h4>
+        <p>Strategy without follow-through is useless. Staying involved means reviewing results, adjusting direction, and ensuring what was planned actually delivers outcomes.</p>
+      </div>
+    </div>
+
+    <div style="margin-bottom: 16px; font-size:10px; letter-spacing:3px; text-transform:uppercase; color:var(--teal); font-weight:600;">How Execution Actually Works — Step by Step</div>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">01</div>
+        <h4>Strategy Sprint</h4>
+        <p>Align on 1 clear priority per month. No scattered effort. One focused goal with a clear plan behind it.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">02</div>
+        <h4>Execution Brief</h4>
+        <p>A detailed brief is created for each deliverable — content, design, campaigns — so freelancers execute with zero ambiguity.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">03</div>
+        <h4>Review & Iterate</h4>
+        <p>Every output is reviewed against the strategy. What works gets scaled. What does not gets replaced fast.</p>
+      </div>
+    </div>
+
+    <div class="callout" style="margin-top:32px;">
+      <p>Anthlete already has <strong>strong offline execution, partnerships, and product quality.</strong> What is missing is a consistent strategic layer that connects all of it into a brand the market recognises and trusts.</p>
+    </div>
+  </div>
+
+  <div class="rule"></div>
+
+  <!-- ── QUESTION 02 ── -->
+  <div class="section">
+    <div class="section-header">
+      <div class="q-badge amber">Question 02</div>
+      <div class="section-title-block">
+        <div class="section-eyebrow amber">Premium Growth Strategy</div>
+        <h2 class="section-title">How Do We Grow Reach Without<br>Reducing Our Premium Pricing?</h2>
+      </div>
+    </div>
+
+    <div class="pull-quote">
+      <p>The answer is not to lower the price. The answer is to <em>raise the perceived value</em> — so the price feels justified.</p>
+    </div>
+
+    <div class="problem-grid">
+      <div class="problem-box situation">
+        <span class="pb-label">The Current Situation</span>
+        <ul>
+          <li>Strong offline presence & excellent product quality</li>
+          <li>NFSU-NSTS certified brand with real credibility</li>
+          <li>Cricketer founders — authentic sports DNA</li>
+          <li>Big collaborations: Adidas, Puma, Delhi Capitals, PKL, World Boxing</li>
+          <li><strong style="color:var(--amber);">But online presence is weak.</strong> Most people who could afford Anthlete simply don't know the brand exists.</li>
+        </ul>
+      </div>
+      <div class="problem-box solution">
+        <span class="pb-label">The Real Problem & Solution</span>
+        <ul>
+          <li>The problem is NOT the price</li>
+          <li>The problem is visibility and trust</li>
+          <li>Premium brands attract the right customers by making their value undeniable</li>
+          <li>Anthlete has everything needed to do this</li>
+          <li>The strategy is about making that value <strong style="color:var(--teal);">visible, accessible, and aspirational</strong></li>
+        </ul>
+      </div>
+    </div>
+
+    <div style="margin-bottom: 16px; font-size:10px; letter-spacing:3px; text-transform:uppercase; color:var(--teal); font-weight:600;">Three Strategic Levers to Grow at Premium Positioning</div>
+    <div class="levers-grid">
+      <div class="lever">
+        <div class="lever-head">
+          <div class="num">1</div>
+          <h4>Make the Premium Value Undeniable</h4>
+        </div>
+        <div class="lever-body">
+          <ul>
+            <li>Lead every communication with the NFSU-NSTS certification</li>
+            <li>Show what goes into the product — lab, sourcing, testing</li>
+            <li>Let Rashid Khan, Vijay Shankar & other athletes tell the story authentically</li>
+            <li>Premium price needs premium proof — give people that proof consistently</li>
+          </ul>
+        </div>
+      </div>
+      <div class="lever">
+        <div class="lever-head">
+          <div class="num">2</div>
+          <h4>Build Strong Online Presence</h4>
+        </div>
+        <div class="lever-body">
+          <ul>
+            <li>Website is good — but content is missing</li>
+            <li>Create a 'Watch & Trust' content series — founder stories, athlete routines, product transparency</li>
+            <li>Activate existing athlete roster for consistent social content</li>
+            <li>Turn PKL and boxing partnerships into weekly content — currently underutilised</li>
+          </ul>
+        </div>
+      </div>
+      <div class="lever">
+        <div class="lever-head">
+          <div class="num">3</div>
+          <h4>Expand Audience — Not Price Range</h4>
+        </div>
+        <div class="lever-body">
+          <ul>
+            <li>Target the 35–50 working professional — high income, health-motivated, underserved</li>
+            <li>Enter Tier 2 cities: Nagpur, Lucknow, Indore, Surat — aspirational buyers, low competition</li>
+            <li>Position Anthlete as the premium Indian nutrition brand — not cheap, but worth it</li>
+            <li>Use the membership model as an aspirational entry point for new audiences</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="callout">
+      <p>Apple does not reduce iPhone prices to reach more people. They make the iPhone so desirable that people <strong>find a way to afford it.</strong> Anthlete has the same opportunity — certified quality, cricketer credibility, and real athlete validation.</p>
+    </div>
+  </div>
+
+  <div class="rule"></div>
+
+  <!-- ── EXECUTION ROADMAP ── -->
+  <div class="section">
+    <div class="section-header">
+      <div class="q-badge" style="background:var(--ink-soft);">Roadmap</div>
+      <div class="section-title-block">
+        <div class="section-eyebrow">6-Month Plan</div>
+        <h2 class="section-title">What We Do, When We Do It,<br>and What It Delivers</h2>
+      </div>
+    </div>
+
+    <div class="roadmap">
+      <div class="phase">
+        <div class="phase-header">
+          <span class="phase-tag">Phase 1</span>
+          <span class="phase-name">Foundation</span>
+          <span class="phase-period">Month 1–2</span>
+        </div>
+        <div class="phase-body">
+          <div class="phase-item">
+            <h5>Brand Audit & Positioning</h5>
+            <p>Complete audit of Anthlete's online presence, messaging, and positioning gaps. Output: a clear brand voice guide and positioning statement.</p>
+          </div>
+          <div class="phase-item">
+            <h5>Content Strategy & Calendar</h5>
+            <p>A 90-day content plan across Instagram and website — built around certification story, athlete endorsements, product transparency, and membership value.</p>
+          </div>
+          <div class="phase-item">
+            <h5>Online Presence Activation</h5>
+            <p>Website review and improvement recommendations. Instagram profile optimisation. 3–4 high-quality posts per week with clear intent.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="phase">
+        <div class="phase-header">
+          <span class="phase-tag">Phase 2</span>
+          <span class="phase-name">Traction</span>
+          <span class="phase-period">Month 2–4</span>
+        </div>
+        <div class="phase-body">
+          <div class="phase-item">
+            <h5>Athlete Content Activation</h5>
+            <p>Brief and coordinate content from existing athlete roster — Rashid Khan, Vijay Shankar, and others. Genuine usage stories, training routines, product experiences.</p>
+          </div>
+          <div class="phase-item">
+            <h5>Tier 2 City Market Entry</h5>
+            <p>Identify 3 priority Tier 2 cities. Develop localised outreach strategy — regional gym partnerships, sports academies, college sports programs.</p>
+          </div>
+          <div class="phase-item">
+            <h5>Membership Campaign</h5>
+            <p>Reframe membership plans as aspirational access programs. 'Train like a certified athlete' positioning. Target 30–50 working professional demographic specifically.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="phase">
+        <div class="phase-header">
+          <span class="phase-tag">Phase 3</span>
+          <span class="phase-name">Scale</span>
+          <span class="phase-period">Month 4–6</span>
+        </div>
+        <div class="phase-body">
+          <div class="phase-item">
+            <h5>Performance Review</h5>
+            <p>Review all metrics — social growth, website traffic, membership conversions, brand awareness signals. Double down on what works. Adjust the roadmap.</p>
+          </div>
+          <div class="phase-item">
+            <h5>Offline–Online Integration</h5>
+            <p>Build a strategy that connects Anthlete's strong offline presence with its online visibility — so every collaboration, sponsorship, and event feeds the digital brand.</p>
+          </div>
+          <div class="phase-item">
+            <h5>Long-Term Brand Building</h5>
+            <p>By Month 6: clear consistent brand voice online, a growing audience of right consumers, and a reputation that matches the quality of the products.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="outcome">
+      <div class="oc-label">Expected Outcome</div>
+      <p>A brand that looks and feels as premium online as it is offline. A growing audience of high-intent consumers who understand why Anthlete is worth the price. And a clear, consistent strategy that the entire team can execute confidently.</p>
+    </div>
+  </div>
+
+  <div class="rule"></div>
+
+  <!-- ── HOW I WORK ── -->
+  <div class="section">
+    <div class="section-header">
+      <div class="q-badge" style="background:var(--teal-bright); color:var(--ink);">Working Style</div>
+      <div class="section-title-block">
+        <div class="section-eyebrow">Transparency First</div>
+        <h2 class="section-title">What You Can Expect<br>From This Engagement</h2>
+      </div>
+    </div>
+
+    <div class="work-grid">
+      <div class="work-card">
+        <h4>A Dedicated Strategy Partner</h4>
+        <p>Not a vendor delivering a document and disappearing. Invested in Anthlete's outcomes — every decision, every piece of content, every campaign is evaluated against whether it moves the brand forward.</p>
+      </div>
+      <div class="work-card">
+        <h4>Fresh Perspective & Honest Thinking</h4>
+        <p>You'll hear what genuinely will and won't work — even if it's not what you want to hear. That honesty is more valuable than telling you what sounds good.</p>
+      </div>
+      <div class="work-card">
+        <h4>Scales With Your Needs</h4>
+        <p>Start lean. As the brand grows and execution needs increase, the team around the strategy grows too. But the strategic thinking stays consistent and focused throughout.</p>
+      </div>
+      <div class="work-card">
+        <h4>Accountable to Outcomes — Not Outputs</h4>
+        <p>Delivering a PDF is easy. Delivering a brand that actually grows is the goal. Success is measured by what changes in Anthlete's market position — not by how many slides are produced.</p>
+      </div>
+    </div>
+
+    <div class="callout" style="margin-top:32px;">
+      <p>Anthlete already has the credentials, the products, and the partnerships to be <strong>India's most trusted nutrition brand.</strong> What it needs now is a consistent strategic layer that connects everything together and communicates it clearly to the right audience.</p>
+    </div>
+  </div>
+
+</div>
+
+<!-- ════════════════════ FOOTER ════════════════════ -->
+<div class="footer">
+  <div class="footer-left">
+    <div class="name">Kunal Binjewar</div>
+    <div class="role">Brand & GTM Strategist</div>
+  </div>
+  <div class="footer-right">
+    <a href="https://linkedin.com/in/kunalbinjewar">linkedin.com/in/kunalbinjewar</a>
+    <a href="https://casestudiesbykunal.vercel.app">casestudiesbykunal.vercel.app</a>
+    <div class="disclaimer">This document was prepared as a follow-up to our strategy discussion. All insights are based on publicly available information and direct analysis of Anthlete Nutritions.</div>
+  </div>
+</div>
+
+</body>
+</html>
